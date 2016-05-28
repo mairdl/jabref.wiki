@@ -22,7 +22,7 @@ Ziel |	Notiz in PDF löschen
 -----|-----------------------
 Akteure |	User
 Vorbedingung |	PDF ist in JabRef verlinkt und enthält Notizen
-Normalablauf |	 <ul><li>User öffnet die PDF in JabRef durch Doppelklick oder durch Anklicken mit der rechten Maustaste und wählt „Öffnen“</li><li>Es öffnet sich ein Fenster in dem die PDF angezeigt wird</li><li>User scrollt zu gewünschten Stelle und wählt die zu löschende Notiz aus und klickt auf Sie mit der rechten Maustaste und wählt „Notiz löschen“<li><li>Ein Dialog öffnet sich um das Löschen zu bestätigen oder abzubrechen</li><li>Der User wählt „Ja“, der Dialog schließt sich und die Notiz wurde gelöscht</li></ul>
+Normalablauf |	 <ul><li>User öffnet die PDF in JabRef durch Doppelklick oder durch Anklicken mit der rechten Maustaste und wählt „Öffnen“</li><li>Es öffnet sich ein Fenster in dem die PDF angezeigt wird</li><li>User scrollt zu gewünschten Stelle und wählt die zu löschende Notiz aus und klickt auf Sie mit der rechten Maustaste und wählt „Notiz löschen“</li><li>Ein Dialog öffnet sich um das Löschen zu bestätigen oder abzubrechen</li><li>Der User wählt „Ja“, der Dialog schließt sich und die Notiz wurde gelöscht</li></ul>
 Nachbedingungen |	Notiz wurde gelöscht
 Sonderfälle |	User wählt „Nein“ im Dialog
 Nachbedingungen| Notiz wird nicht gelöscht
