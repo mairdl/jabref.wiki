@@ -3,7 +3,6 @@ Keys - new | Keys - old | Function
 -----------|------------|---------
 F7	| alt + f | Automatically set file links
 F8	| ctrl + shift + F7  | Cleanup entries
-F9	| todo | Switch preview layout
 alt + F7 | alt+ F | Automatically set file links
 alt + 1	| ctrl + shift + E | Focus entry table
 alt + 2	| ctrl + F9 | Toggle entry/preview editor 
