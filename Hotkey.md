@@ -12,7 +12,7 @@ alt + 4	| | Open office/libre office connection
 alt + 5	| F5 | web search
 alt + 6	| ctrl + alt + T | hide/show toolbar  
 ctrl + shift + F7 | ctrl + f4 |	Synchronize file links 
-Ctrl + shift R | new hotkey | Technical report
+Ctrl + shift R |  | Technical report
 
 ## Deleted
 
