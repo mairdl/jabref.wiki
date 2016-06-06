@@ -1,6 +1,6 @@
 #Key Binding Changes
-Keys - new |Keys - old | Function
----------------------------------
+Keys - new | Keys - old | Function
+----------------------------------
 F7	| alt + f | Automatically set file links
 F8	| ctrl + shift + F7  | Cleanup entries
 F9	| |Switch preview layout
